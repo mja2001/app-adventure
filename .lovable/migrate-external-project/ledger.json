@@ -3,36 +3,36 @@
     "capability": "code",
     "source": "React/Vite single-page discovery UI",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Port source UI into Lovable web app"
+    "status": "verified",
+    "next_action": "Original design and screens checked at desktop and mobile widths; six tests passed"
   },
   {
     "capability": "schema",
     "source": "profiles SQL table with authenticated read and owner write",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Create in Lovable Cloud"
+    "status": "verified",
+    "next_action": "Cloud profile create/update and connection save/read checked with temporary member"
   },
   {
     "capability": "records",
     "source": "No database export; five sample profiles in source",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Request existing records after preview; preserve labeled samples"
+    "next_action": "Attach original provider CSV/JSON exports for profiles and users with original IDs and emails, or explicitly skip existing-data migration."
   },
   {
     "capability": "auth identities",
     "source": "Optional Supabase session; no registration UI or user export",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Implement Cloud sign-in; request user export"
+    "next_action": "Email signup/signin and recovery implemented. Existing user export and real email verification/password setup still needed; imported identity linking remains pending."
   },
   {
     "capability": "authorization",
     "source": "Authenticated profile reads and owner writes",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Preserve access boundaries"
+    "status": "verified",
+    "next_action": "Cross-member connection reads and profile writes blocked in browser checks"
   },
   {
     "capability": "uploaded file bytes",
@@ -80,21 +80,21 @@
     "capability": "secrets",
     "source": "Source database URL and anon key configuration",
     "outcome": "replace",
-    "status": "pending",
-    "next_action": "Use Cloud configuration"
+    "status": "verified",
+    "next_action": "Generated Cloud configuration included; no retained external secrets needed"
   },
   {
     "capability": "cutover",
     "source": "Vercel deployment instructions only",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Publish Lovable app when ready"
+    "next_action": "Published URL exists but latest migrated changes still require publishing and published-site verification."
   },
   {
     "capability": "verification",
     "source": "Matching and local connection saves; no messaging",
     "outcome": "verify",
-    "status": "pending",
-    "next_action": "Test discovery, filtering, profile saves and connections"
+    "status": "verified",
+    "next_action": "Search, URL filters, matching, save/reload, editing and sign-out checked; temporary records removed"
   }
 ]

@@ -64,5 +64,10 @@ export function useBuddies() {
     if (error) throw error;
     await client.invalidateQueries({ queryKey: ['connections', userId] });
   }
-  return { session, ready, profile, people, connected: connectionsQuery.data ?? [], saveProfile, connect, removeConnection, loading: !!userId && (profilesQuery.isPending || connectionsQuery.isPending), error: profilesQuery.error || connectionsQuery.error };
+  async function signOut() {
+    await client.cancelQueries();
+    client.clear();
+    return supabase.auth.signOut();
+  }
+  return { signOut, session, ready, profile, people, connected: connectionsQuery.data ?? [], saveProfile, connect, removeConnection, loading: !!userId && (profilesQuery.isPending || connectionsQuery.isPending), error: profilesQuery.error || connectionsQuery.error };
 }
