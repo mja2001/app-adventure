@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "React/Vite single-page discovery UI",
+    "outcome": "migrate",
+    "status": "in_progress",
+    "next_action": "Port source UI into Lovable web app"
+  },
+  {
+    "capability": "schema",
+    "source": "profiles SQL table with authenticated read and owner write",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Create in Lovable Cloud"
+  },
+  {
+    "capability": "records",
+    "source": "No database export; five sample profiles in source",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Request existing records after preview; preserve labeled samples"
+  },
+  {
+    "capability": "auth identities",
+    "source": "Optional Supabase session; no registration UI or user export",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Implement Cloud sign-in; request user export"
+  },
+  {
+    "capability": "authorization",
+    "source": "Authenticated profile reads and owner writes",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Preserve access boundaries"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "CSS illustration and emoji; no uploaded media",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "external providers",
+    "source": "Only replaced database/auth client detected",
+    "outcome": "replace",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "No server endpoints in source",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "callbacks",
+    "source": "No callback handlers in source",
+    "outcome": "replace",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "webhooks",
+    "source": "None in source",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "schedules",
+    "source": "None in source",
+    "outcome": "preserve",
+    "status": "not_applicable",
+    "next_action": "None"
+  },
+  {
+    "capability": "secrets",
+    "source": "Source database URL and anon key configuration",
+    "outcome": "replace",
+    "status": "pending",
+    "next_action": "Use Cloud configuration"
+  },
+  {
+    "capability": "cutover",
+    "source": "Vercel deployment instructions only",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Publish Lovable app when ready"
+  },
+  {
+    "capability": "verification",
+    "source": "Matching and local connection saves; no messaging",
+    "outcome": "verify",
+    "status": "pending",
+    "next_action": "Test discovery, filtering, profile saves and connections"
+  }
+]

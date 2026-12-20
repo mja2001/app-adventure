@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start file routes with the scaffold-pinned package versions; the archived Vite entry points are replaced, not retained.
+- Keep matching, sample fixtures and session-dependent Cloud access in src/features/buddies; this separates source business rules from screen markup.
+- Use the generated Cloud client with RLS for profiles and private connection saves; never persist application data in browser storage.

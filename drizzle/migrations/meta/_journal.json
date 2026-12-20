@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797741250948,
+      "tag": "0000_winterbreak_profiles_and_connections",
+      "breakpoints": true
+    }
+  ]
+}
